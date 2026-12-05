@@ -16,7 +16,6 @@ public interface UserRepo extends JpaRepository<User,Integer> {
 
 
     List<User> findAllByRole(String customer, Sort sort);
-|\
-       7\777777777777777747
-    \List<User> findAllByUsernameContainingIgnoreCaseAndRole(String keyword, String customer);
+
+    List<User> findAllByUsernameContainingIgnoreCaseAndRole(String keyword, String customer);
 }
